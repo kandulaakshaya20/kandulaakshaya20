@@ -7,7 +7,7 @@
 
 - 📫 How to reach me **akshayareddykandula@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1sQCk7hfoc8BLuPs7bs1dOj4voovJZBwB/view?usp=drivesdk](https://drive.google.com/file/d/1sQCk7hfoc8BLuPs7bs1dOj4voovJZBwB/view?usp=drivesdk)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1uCaBmwiSf3UlXjHal2GiKMiQ0YaGqtcT/view?usp=drivesdk](https://drive.google.com/file/d/1uCaBmwiSf3UlXjHal2GiKMiQ0YaGqtcT/view?usp=drivesdk)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
